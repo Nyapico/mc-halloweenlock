@@ -1,0 +1,9 @@
+name: HalloweenLock
+version: 0.1.0
+api-version: '1.21'
+main: com.studiodom.halloweenlock.HalloweenLock
+description: 免除リスト以外の人が持ち物を捨てる・しまうのを止める（ハロウィン台の手伝い用）
+commands:
+  hlock:
+    description: 封じの状態確認と切り替え（免除リストの人だけ使える）
+    usage: /hlock <status|on|off>
